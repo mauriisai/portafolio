@@ -1,0 +1,33 @@
+/* Estilos exclusivos de Costa Alta. Se importa desde globals.css; al separar el proyecto basta con mover este archivo. */
+
+@theme inline {
+  --font-display: var(--font-newsreader);
+  --font-body: var(--font-hanken);
+}
+
+@theme {
+  --color-sal: #f1f3f0;
+  --color-basalto: #262b2e;
+  --color-pacifico: #123f4f;
+  --color-maquilishuat: #e6a6be;
+  --color-salvia: #8fa597;
+  --color-arena: #8c8a84;
+}
+
+/* Los campos de texto marcan el foco con su borde inferior */
+[data-costa] :focus-visible:not(input, textarea) {
+  outline: 2px solid var(--color-maquilishuat);
+  outline-offset: 3px;
+}
+
+/* Lenis: requerido para que el scroll suave no choque con el scroll nativo */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}

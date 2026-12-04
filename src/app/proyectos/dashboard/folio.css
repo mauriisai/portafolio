@@ -1,0 +1,39 @@
+/* Estilos exclusivos de Folio. Se importa desde globals.css; al separar el proyecto basta con mover este archivo. */
+
+/* :root:has() alcanza también a los diálogos, que se renderizan fuera del contenedor [data-folio]. */
+:root:has([data-folio]) {
+  --background: #f5f6f8;
+  --foreground: #172033;
+  --card: #ffffff;
+  --card-foreground: #172033;
+  --popover: #ffffff;
+  --popover-foreground: #172033;
+  --primary: #1f4e79;
+  --primary-foreground: #ffffff;
+  --secondary: #eceff3;
+  --secondary-foreground: #172033;
+  --muted: #eef0f3;
+  --muted-foreground: #5b6576;
+  --accent: #e8eef5;
+  --accent-foreground: #172033;
+  --destructive: #c42b2c;
+  --border: #e1e5eb;
+  --input: #cfd6df;
+  --ring: #1f4e79;
+  --radius: 0.5rem;
+
+  /* Series de gráficas y estados (paleta validada para daltonismo) */
+  --serie-1: #257de0;
+  --serie-2: #f47230;
+  --estado-bien: #0aac23;
+  --estado-alerta: #fbb315;
+  --estado-serio: #f18a59;
+  --estado-critico: #dc3c3d;
+  --texto-bien: #006c10;
+  --grid: #e7e7e7;
+  --eje: #c2c2c2;
+}
+
+:root:has([data-folio]) body {
+  font-family: var(--font-public), system-ui, sans-serif;
+}

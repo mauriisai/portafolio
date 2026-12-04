@@ -1,0 +1,35 @@
+/* Estilos exclusivos de Tierra Roja. Se importa desde globals.css; al separar el proyecto basta con mover este archivo. */
+
+@theme {
+  --color-hoja: #1e3a2b;
+  --color-cereza: #b3262e;
+  --color-papel: #f4f4f1;
+  --color-grafito: #1c1c1a;
+  --color-linea: #e2e2dc;
+}
+
+/* :root:has() alcanza también al panel del carrito, que se renderiza fuera del contenedor. */
+:root:has([data-tienda]) {
+  --background: #ffffff;
+  --foreground: #1c1c1a;
+  --popover: #ffffff;
+  --popover-foreground: #1c1c1a;
+  --primary: #1e3a2b;
+  --primary-foreground: #ffffff;
+  --muted: #f4f4f1;
+  --muted-foreground: #5f5f58;
+  --border: #e2e2dc;
+  --input: #cfcfc6;
+  --ring: #1e3a2b;
+  --destructive: #b3262e;
+  --radius: 0.375rem;
+}
+
+:root:has([data-tienda]) body {
+  font-family: var(--font-archivo), system-ui, sans-serif;
+}
+
+/* Títulos con aspecto de etiqueta: la misma familia, más ancha */
+.ancho {
+  font-stretch: 125%;
+}
