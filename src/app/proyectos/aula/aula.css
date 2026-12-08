@@ -1,0 +1,79 @@
+/* Estilos exclusivos de Trazos. Se importa desde globals.css; al separar el proyecto basta con mover este archivo. */
+
+@theme {
+  --color-tz-papel: #faf7f2;
+  --color-tz-tinta: #1d2433;
+  --color-tz-pizarra: #24564d;
+  --color-tz-mostaza: #f2b134;
+  --color-tz-coral: #e0664a;
+
+  /* Color por materia: fondo claro + texto oscuro, contraste AA */
+  --color-tz-lectura: #fde4dc;
+  --color-tz-lectura-texto: #8a2e18;
+  --color-tz-mate: #dceafb;
+  --color-tz-mate-texto: #1b4f8a;
+  --color-tz-ciencia: #dcf2e3;
+  --color-tz-ciencia-texto: #1d6235;
+  --color-tz-ingles: #ece3fb;
+  --color-tz-ingles-texto: #5a2f99;
+  --color-tz-arte: #fdf0cf;
+  --color-tz-arte-texto: #7a5300;
+}
+
+/* :root:has() alcanza también a diálogos y menús, que se renderizan fuera del contenedor [data-aula]. */
+:root:has([data-aula]) {
+  --background: #faf7f2;
+  --foreground: #1d2433;
+  --card: #ffffff;
+  --card-foreground: #1d2433;
+  --popover: #ffffff;
+  --popover-foreground: #1d2433;
+  --primary: #24564d;
+  --primary-foreground: #ffffff;
+  --secondary: #f1ece3;
+  --secondary-foreground: #1d2433;
+  --muted: #f3efe8;
+  --muted-foreground: #5c6170;
+  --accent: #e5efeb;
+  --accent-foreground: #1d2433;
+  --destructive: #c4372c;
+  --border: #e7e0d4;
+  --input: #d5cdbf;
+  --ring: #24564d;
+  --radius: 0.75rem;
+}
+
+:root:has([data-aula]) body {
+  font-family: var(--font-nunito), system-ui, sans-serif;
+}
+
+.titulo-tz {
+  font-family: var(--font-fraunces), Georgia, serif;
+  font-variation-settings: "SOFT" 100;
+  letter-spacing: -0.01em;
+}
+
+/* Subrayado tipo trazo de marcador para destacar palabras */
+.trazo-tz {
+  background: linear-gradient(transparent 62%, color-mix(in oklab, var(--color-tz-mostaza) 70%, transparent) 62% 92%, transparent 92%);
+  padding-inline: 0.1em;
+}
+
+@media print {
+  :root:has([data-aula]) body {
+    background: #fff;
+  }
+  [data-no-imprimir] {
+    display: none !important;
+  }
+}
+
+/* Barra de carga indeterminada al procesar archivos */
+@keyframes tz-carga {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(300%);
+  }
+}
