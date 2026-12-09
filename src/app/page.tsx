@@ -6,6 +6,7 @@ import { CopiarCorreo } from "./_portada/CopiarCorreo";
 import marca from "@/assets/portafolio/marca.jpg";
 import dashboard from "@/assets/portafolio/dashboard.jpg";
 import tienda from "@/assets/portafolio/tienda.jpg";
+import aula from "@/assets/portafolio/aula.jpg";
 
 const mono = Geist_Mono({ variable: "--font-mono-portada", subsets: ["latin"] });
 
@@ -76,6 +77,21 @@ const PROYECTOS: Proyecto[] = [
     imagen: tienda,
     alt: "Catálogo de Tierra Roja con bolsas de café de colores y sus precios",
   },
+  {
+    area: "Plataforma educativa",
+    nombre: "Trazos",
+    resumen: "Bitácora de clases particulares: la maestra comparte fotos, videos y avances de cada sesión, y cada familia ve solo lo de sus hijos.",
+    puntos: [
+      "Vínculos de familias y maestras con cada niño: un encargado con varios hijos y un niño con varios encargados",
+      "Subida de fotos y videos con arrastrar y soltar, optimización en el navegador y guardado en IndexedDB",
+      "Autorización de imagen por niño, privacidad entre familias y avisos de actividades sin ver",
+      "Calendario con asistencia, avances por habilidad y reporte mensual imprimible",
+    ],
+    stack: ["Next.js", "TypeScript", "Zustand", "IndexedDB", "shadcn/ui"],
+    href: "/proyectos/aula",
+    imagen: aula,
+    alt: "Portada de Trazos con fotos de niños escribiendo, coloreando y haciendo experimentos",
+  },
 ];
 
 export default function Portada() {
@@ -118,8 +134,8 @@ export default function Portada() {
             Construyo aplicaciones web que se entienden a la primera.
           </h1>
           <p className="mt-8 max-w-2xl text-lg leading-relaxed text-[#a3a29b]">
-            Trabajo en el backend con Java, Spring y Oracle, y en el frontend con Angular y React. Aquí hay tres demos de áreas distintas: un sitio de
-            marca, una aplicación de gestión y una tienda en línea. Todas funcionan; ábrelas y úsalas.
+            Trabajo en el backend con Java, Spring y Oracle, y en el frontend con Angular y React. Aquí hay cuatro demos de áreas distintas: un sitio de
+            marca, una aplicación de gestión, una tienda en línea y una plataforma educativa. Todas funcionan; ábrelas y úsalas.
           </p>
         </section>
 
